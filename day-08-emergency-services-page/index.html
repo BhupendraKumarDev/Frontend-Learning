@@ -1,34 +1,79 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>RescueHub | Emergency Assistance</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+    <!-- Header -->
     <header>
-        <h1>RescueHub</h1>
+        <h1>🚑 RescueHub</h1>
         <h3>Emergency Assistance at Your Fingertips</h3>
     </header>
+
+    <!-- Navigation -->
     <nav>
-        <a href="">Home</a>
-        <a href="Emergency"></a>
-        <a href="">Hospitals</a>
-        <a href="">Contacts</a>
+        <a href="#home">Home</a>
+        <a href="#emergency">Emergency</a>
+        <a href="#hospitals">Hospitals</a>
+        <a href="#contacts">Contacts</a>
     </nav>
 
-    <section>
+    <!-- Hero Section -->
+    <section id="home">
         <h1>Emergency Assistance</h1>
         <p>Stay calm. Get the right help at the right time.</p>
-        <button>Get Emergency Help</button>
+        <button type="button">Get Emergency Help</button>
     </section>
 
-    <div class="main">
-        <h1>Emergency Services</h1>
-    </div>
-    <div class="card"></div>
-    <div class="card"></div>
-    <div class="card"></div>
+    <!-- Emergency Services -->
+    <main>
+        <div class="main" id="emergency">
+            <h1>Emergency Services</h1>
+            <p>Quick access to essential emergency services.</p>
+        </div>
+
+        <div class="services">
+
+            <div class="card">
+                <h2>🚑 Ambulance</h2>
+                <p>Get immediate ambulance assistance during medical emergencies.</p>
+                <a href="tel:112">Call Emergency</a>
+            </div>
+
+            <div class="card" id="hospitals">
+                <h2>🏥 Hospitals</h2>
+                <p>Find nearby hospitals and get access to medical facilities.</p>
+                <a href="https://www.google.com/maps/search/hospitals+near+me/" target="_blank" rel="noopener noreferrer">Find Hospitals</a>
+            </div>
+
+            <div class="card">
+                <h2>🚒 Fire Services</h2>
+                <p>Get quick assistance during fire and rescue emergencies.</p>
+                <a href="tel:112">Call Emergency</a>
+            </div>
+
+        </div>
+
+        <!-- Emergency Contact -->
+        <section id="contacts">
+            <h1>Need Immediate Help?</h1>
+            <p>In India, dial 112 for emergency assistance.</p>
+            <a href="tel:112">Call 112</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 RescueHub. All Rights Reserved.</p>
+        <p>Stay Safe. Stay Prepared.</p>
+    </footer>
+
 </body>
 </html>
+```
