@@ -50,6 +50,24 @@
 </select>
     <label for="fitness">Fitness Score</label>
     <input type="range" id="fitness" name="fitness" min="0" max="100" value="50">
+    <fieldset>
+    <legend>Choose Your Mission</legend>
+
+    <label>
+        <input type="radio" name="mission" value="moon" required>
+        Moon Exploration
+    </label>
+
+    <label>
+        <input type="radio" name="mission" value="mars">
+        Mars Mission
+    </label>
+
+    <label>
+        <input type="radio" name="mission" value="space">
+        Deep Space Exploration
+    </label>
+</fieldset>
     <label for="camp-date">Camp Date</label>
     <input type="date" id="camp-date" name="camp-date" required>
     <button type="submit">Register for camp</button>
