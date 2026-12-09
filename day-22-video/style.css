@@ -1,0 +1,9 @@
+video{
+    border-radius: 30px;
+    margin: 100px;
+    box-shadow: 1px 1px 20px black;
+}
+
+video:hover{
+    zoom: 10px;
+}
