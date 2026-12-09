@@ -7,3 +7,7 @@ video{
 video:hover{
     zoom: 10px;
 }
+
+body{
+    background-color: powderblue;
+}
