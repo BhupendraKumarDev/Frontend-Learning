@@ -11,3 +11,18 @@ video:hover{
 body{
     background-color: powderblue;
 }
+
+button{
+    font-size:large;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: rgb(200, 200, 78);
+    box-shadow: 1px 1px 10px black;
+    margin-bottom: 100px;
+}
+
+button:hover{
+    background-color: yellow;
+    cursor: pointer;
+}
