@@ -266,3 +266,27 @@ tbody tr:hover {
 tbody td {
     color: #475569;
 }
+
+/* Small Mobile Screen Improvements */
+@media (max-width: 480px) {
+
+    .main-content {
+        padding: 12px;
+    }
+
+    .stat-card {
+        padding: 18px;
+    }
+
+    .stat-card h2 {
+        font-size: 24px;
+    }
+
+    .content-box {
+        padding: 15px;
+    }
+
+    .topbar h1 {
+        font-size: 23px;
+    }
+}
