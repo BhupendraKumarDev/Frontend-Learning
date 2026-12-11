@@ -1,14 +1,142 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SchoolDashboard</title>
+    <title>School Management Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    <h1>School Management Dashboard</h1>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>EduManage</h2>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#students">Students</a>
+            <a href="#teachers">Teachers</a>
+            <a href="#attendance">Attendance</a>
+            <a href="#events">Events</a>
+            <a href="#settings">Settings</a>
+        </nav>
+    </aside>
+
+    <!-- Main Dashboard -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back, Admin!</p>
+            </div>
+            <div class="admin">Admin Profile 👤</div>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <h2>1,250</h2>
+                <p>Active students</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Teachers</h3>
+                <h2>85</h2>
+                <p>Teaching staff</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Classes</h3>
+                <h2>32</h2>
+                <p>Running classes</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Attendance</h3>
+                <h2>92%</h2>
+                <p>Today's attendance</p>
+            </div>
+
+        </section>
+
+        <!-- Students Table -->
+        <section class="content-box" id="students">
+            <h2>Recent Students</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Class</th>
+                        <th>Roll No.</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Rahul Sharma</td>
+                        <td>10th</td>
+                        <td>101</td>
+                        <td><span class="status">Active</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Amit Kumar</td>
+                        <td>9th</td>
+                        <td>102</td>
+                        <td><span class="status">Active</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Priya Singh</td>
+                        <td>12th</td>
+                        <td>103</td>
+                        <td><span class="status">Active</span></td>
+                    </tr>
+
+                    <tr>
+                        <td>Neha Verma</td>
+                        <td>8th</td>
+                        <td>104</td>
+                        <td><span class="status">Active</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Events -->
+        <section class="content-box" id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="event">
+                <h3>Annual Sports Day</h3>
+                <p>15 December 2026</p>
+            </div>
+
+            <div class="event">
+                <h3>Parent Teacher Meeting</h3>
+                <p>20 December 2026</p>
+            </div>
+
+            <div class="event">
+                <h3>Winter Vacation</h3>
+                <p>25 December 2026</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 EduManage | School Management System</p>
+        </footer>
+
+    </main>
+</div>
 
 </body>
 </html>
