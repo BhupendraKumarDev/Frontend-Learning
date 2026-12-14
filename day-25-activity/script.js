@@ -1,19 +1,27 @@
 
 const loadBtn = document.getElementById("loadBtn");
+const nextBtn = document.getElementById("next");
 
+let userId = 1;
 
-loadBtn.addEventListener("click", function () {
+// Function to fetch user data
+function loadUser(id) {
 
-    // Send Fetch request to API
-    fetch("https://jsonplaceholder.typicode.com/users/1")
+    fetch(`https://jsonplaceholder.typicode.com/users/${id}`)
 
-        // Convert response into JSON object
-        .then(response => response.json())
+        // Convert response into JSON
+        .then(response => {
 
-        // Get user data
+            if (!response.ok) {
+                throw new Error("User not found");
+            }
+
+            return response.json();
+        })
+
+        // Display user data
         .then(data => {
 
-            // Display Name and Email
             document.getElementById("name").innerText = data.name;
             document.getElementById("email").innerText = data.email;
 
@@ -24,5 +32,25 @@ loadBtn.addEventListener("click", function () {
             console.log("Error:", error);
             alert("Failed to load user!");
         });
+}
+
+// Load User button
+loadBtn.addEventListener("click", function () {
+
+    userId = 1;
+    loadUser(userId);
+
 });
 
+// Next User button
+nextBtn.addEventListener("click", function () {
+
+    userId++;
+
+    if (userId > 10) {
+        userId = 1;
+    }
+
+    loadUser(userId);
+
+});
