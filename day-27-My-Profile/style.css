@@ -1,0 +1,38 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+.profile {
+    background-color: white;
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+h1 {
+    color: blue;
+}
+
+h2 {
+    color: black;
+}
+
+p {
+    color: gray;
+}
+
+ul {
+    text-align: left;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
