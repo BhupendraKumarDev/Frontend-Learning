@@ -68,3 +68,18 @@ footer {
     margin: 20px;
     border-radius: 8px;
 }
+
+
+.offers {
+    text-align: center;
+    padding: 20px;
+}
+
+.offer {
+    background-color: white;
+    border: 1px solid orange;
+    padding: 10px;
+    margin: 10px auto;
+    width: 250px;
+    border-radius: 8px;
+}
