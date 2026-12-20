@@ -83,3 +83,16 @@ footer {
     width: 250px;
     border-radius: 8px;
 }
+
+button {
+    background-color: orange;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkorange;
+}
