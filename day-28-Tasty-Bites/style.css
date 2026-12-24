@@ -49,6 +49,7 @@ main {
     transition: 0.3s;
     border: 2px solid orange;
     background-color: #fffaf0;
+    margin-bottom: 15px;
 }
 
 .food:hover {
