@@ -50,6 +50,7 @@ main {
     border: 2px solid orange;
     background-color: #fffaf0;
     margin-bottom: 15px;
+    padding: 20px;
 }
 
 .food:hover {
