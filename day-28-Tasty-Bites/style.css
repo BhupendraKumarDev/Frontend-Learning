@@ -140,3 +140,8 @@ nav a:hover {
     color: orange;
     text-decoration: underline;
 }
+
+.food p {
+    color: gray;
+    font-size: 14px;
+}
