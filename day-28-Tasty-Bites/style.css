@@ -134,6 +134,7 @@ header h1 {
 
 nav {
     padding: 20px;
+    cursor: pointer;
 }
 
 nav a:hover {
