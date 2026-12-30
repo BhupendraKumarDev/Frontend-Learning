@@ -150,3 +150,8 @@ nav a:hover {
 .food h3 {
     font-size: 20px;
 }
+
+button:hover {
+    background-color: green;
+    color: white;
+}
