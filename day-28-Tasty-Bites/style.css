@@ -156,3 +156,7 @@ button:hover {
     background-color: green;
     color: white;
 }
+
+header h1 {
+    letter-spacing: 2px;
+}
