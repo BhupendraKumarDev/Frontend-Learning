@@ -164,3 +164,8 @@ header h1 {
 .food h4 {
     color: green;
 }
+
+.food:hover {
+    background-color: lightyellow;
+    cursor: pointer;
+}
